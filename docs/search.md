@@ -591,3 +591,6 @@ Servers providing web search capabilities or interfacing with specialized search
 
 - [ZeroLabel GEO MCP](https://github.com/BACOI-Server/zerolabel-geo-mcp): Score a local business's AI-search (GEO) readiness out of 100 on 10 weighted checks — reading the page plus /robots.txt and /llms.txt itself to verify Schema.org JSON-LD, blocked AI crawlers, FAQ markup and llms.txt; generate publishable Schema.org JSON-LD (Restaurant/Store/Clinic/LocalBusiness with opening hours and menu prices), an llms.txt draft and...
 - [Recipe for Agents](https://github.com/bolvein-firex/recipe-for-agents-mcp): Find the Apify Actor (ready-made scraper) for a kind of web data and read its input, output fields and price; find step-by-step n8n recipes that move live web data into Google Sheets, Slack, Notion, HubSpot or email, with the importable workflow JSON; and get a ready MCP config for Claude Code, Cursor, VS Code, Codex, Gemini CLI or ChatGPT. Every answer...
+
+
+- [buffq/ats-jobs-mcp](https://github.com/buffq/ats-jobs-mcp): Pure-HTTP, zero-API-key MCP server, CLI & ESM SDK querying official Greenhouse, Lever & Ashby job board APIs across 166 verified tech/AI companies with salary extraction and benchmark analytics.
